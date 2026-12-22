@@ -22,10 +22,10 @@
     "HB":  {
                "PUBLIC":  {
                               "Version":  "3.0.28",
-                              "release_code":  "20Dec26",
-                              "identity_code":  8483,
-                              "release_date_time":  "20Dec26 11:22",
-                              "change_log":  "Automatic release.",
+                              "release_code":  "20Oct26",
+                              "identity_code":  7026,
+                              "release_date_time":  "20Oct26 18:33",
+                              "change_log":  "Rollback to 20Oct26 for bottle load test",
                               "critical":  false
                           }
            },
