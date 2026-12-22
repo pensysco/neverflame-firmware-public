@@ -2,9 +2,9 @@
     "CPH":  {
                 "PUBLIC":  {
                                "Version":  "3.0.28",
-                               "release_code":  "20Dec26",
-                               "identity_code":  8483,
-                               "release_date_time":  "20Dec26 11:31",
+                               "release_code":  "20Oct26",
+                               "identity_code":  7020,
+                               "release_date_time":  "20Oct26 12:03",
                                "change_log":  "Automatic release.",
                                "critical":  false
                            }
@@ -12,9 +12,9 @@
     "CPV":  {
                 "PUBLIC":  {
                                "Version":  "3.0.28",
-                               "release_code":  "20Dec26",
-                               "identity_code":  8483,
-                               "release_date_time":  "20Dec26 11:28",
+                               "release_code":  "20Oct26",
+                               "identity_code":  7020,
+                               "release_date_time":  "20Oct26 12:14",
                                "change_log":  "Automatic release.",
                                "critical":  false
                            }
@@ -23,18 +23,18 @@
                "PUBLIC":  {
                               "Version":  "3.0.28",
                               "release_code":  "20Oct26",
-                              "identity_code":  7026,
-                              "release_date_time":  "20Oct26 18:33",
-                              "change_log":  "Rollback to 20Oct26 for bottle load test",
+                              "identity_code":  7020,
+                              "release_date_time":  "20Oct26 12:22",
+                              "change_log":  "Automatic release.",
                               "critical":  false
                           }
            },
     "CPDH":  {
                  "PUBLIC":  {
                                 "Version":  "3.0.28",
-                                "release_code":  "20Dec26",
-                                "identity_code":  8483,
-                                "release_date_time":  "20Dec26 11:35",
+                                "release_code":  "24Sep26",
+                                "identity_code":  6404,
+                                "release_date_time":  "24Sep26 20:14",
                                 "change_log":  "Automatic release.",
                                 "critical":  false
                             }
@@ -42,9 +42,9 @@
     "CPDL":  {
                  "PUBLIC":  {
                                 "Version":  "3.0.28",
-                                "release_code":  "20Dec26",
-                                "identity_code":  8483,
-                                "release_date_time":  "20Dec26 11:33",
+                                "release_code":  "24Sep26",
+                                "identity_code":  6404,
+                                "release_date_time":  "24Sep26 20:20",
                                 "change_log":  "Automatic release.",
                                 "critical":  false
                             }
