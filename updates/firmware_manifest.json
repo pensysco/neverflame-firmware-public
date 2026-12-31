@@ -12,9 +12,9 @@
     "CPV":  {
                 "PUBLIC":  {
                                "Version":  "3.0.28",
-                               "release_code":  "20Oct26",
-                               "identity_code":  7020,
-                               "release_date_time":  "20Oct26 12:14",
+                               "release_code":  "26Dec26",
+                               "identity_code":  8630,
+                               "release_date_time":  "26Dec26 14:57",
                                "change_log":  "Automatic release.",
                                "critical":  false
                            }
