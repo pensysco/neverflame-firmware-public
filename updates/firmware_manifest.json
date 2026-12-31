@@ -42,9 +42,9 @@
     "CPDL":  {
                  "PUBLIC":  {
                                 "Version":  "3.0.28",
-                                "release_code":  "24Sep26",
-                                "identity_code":  6404,
-                                "release_date_time":  "24Sep26 20:20",
+                                "release_code":  "26Dec26",
+                                "identity_code":  8631,
+                                "release_date_time":  "26Dec26 15:00",
                                 "change_log":  "Automatic release.",
                                 "critical":  false
                             }
